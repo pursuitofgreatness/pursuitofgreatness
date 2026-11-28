@@ -6,7 +6,7 @@
 
 <div data-importer="image" align="center">
   <img data-importer="image" height="200" src="https://i.pinimg.com/736x/f3/7a/e4/f37ae42d95acdac55b435684035406d3.jpg"  />
-  <p data-importer="text" align="center">"idk why tf i'm here"</p>
+  <p data-importer="text" align="center">idk why tf i'm here</p>
 </div>
 
 ###
